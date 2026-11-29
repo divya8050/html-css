@@ -1,0 +1,120 @@
+/* General reset and CSS variables */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --text-color: #333;
+    --bg-color: #f8f9fa;
+    --card-bg: #fff;
+    --border-color: #dee2e6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --border-radius: 8px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    margin: 0;
+    padding: var(--spacing-lg);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex; /* Use flexbox for body to center content */
+    justify-content: center;
+    align-items: flex-start; /* Align content at the top */
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Allow cards to wrap on smaller screens */
+    gap: var(--spacing-lg);
+    justify-content: center; /* Center cards horizontally */
+    max-width: 1200px; /* Limit container width */
+    width: 100%;
+}
+
+/* Product Card styles */
+.product-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px var(--shadow-color);
+    overflow: hidden; /* Ensures image corners are rounded */
+    display: flex;
+    flex-direction: column; /* Stack image and content vertically */
+    width: 100%; /* Default to full width for small screens */
+    max-width: 300px; /* Max width for individual cards */
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-card__image {
+    width: 100%;
+    height: 200px; /* Fixed height for images */
+    object-fit: cover; /* Cover the area without distortion */
+    display: block; /* Remove extra space below image */
+}
+
+.product-card__content {
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allow content to take available vertical space */
+}
+
+.product-card__title {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: var(--spacing-sm);
+    color: var(--primary-color);
+}
+
+.product-card__description {
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-md);
+    flex-grow: 1; /* Allow description to take available space */
+}
+
+.product-card__price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-top: auto; /* Push price and button to the bottom */
+    margin-bottom: var(--spacing-md);
+}
+
+.product-card__button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: var(--spacing-sm) var(--spacing-md);
+    cursor: pointer;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.product-card__button:hover {
+    background-color: #0056b3; /* Darker shade of primary-color */
+}
+
+/* Modifier for featured card */
+.product-card.--featured {
+    border: 2px solid var(--primary-color);
+    box-shadow: 0 6px 12px rgba(0, 123, 255, 0.2);
+}
+
+.product-card.--featured .product-card__button {
+    background-color: var(--secondary-color);
+}
+
+.product-card.--featured .product-card__button:hover {
+    background-color: #545b62; /* Darker shade of secondary-color */
+}
