@@ -6,6 +6,7 @@ Personal repository for HTML5 semantics, modern CSS layout techniques, responsiv
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 | [Building a simple product card with Flexbox](html-css-mastery/04-ui-components/day-63-simple-product-card-flexbox/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/e89a47a704c2fde2bea0ccfea33930cee58c2782) |
 | 2026-11-28 | [Building a Responsive Card Layout with CSS Grid](html-css-mastery/02-flexbox-grid/day-62-responsive-card-grid/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/8b1752f3002bc5f8656cb79ba39dd4ad917d5da5) |
 | 2026-11-27 | [CSS Grid Layout Fundamentals](html-css-mastery/02-flexbox-grid/day-61-css-grid-layout-fundamentals/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/d71f3c740cf054e941077b0201a5cfb9b3c4cd80) |
 | 2026-11-26 | [Responsive Card Layout with Flexbox](html-css-mastery/02-flexbox-grid/day-60-responsive-card-layout/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/dc919e33f9e5a3f0359323e0bd15e341da8a9280) |
