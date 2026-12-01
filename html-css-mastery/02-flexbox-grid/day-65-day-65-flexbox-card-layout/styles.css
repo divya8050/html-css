@@ -1,0 +1,119 @@
+/* Basic reset and body styles */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --text-color: #333;
+    --background-color: #f4f7f6;
+    --card-background: #ffffff;
+    --border-color: #e0e0e0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* For sticky footer layout */
+}
+
+/* Header styles */
+.page-header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Main content area */
+.main-content {
+    flex-grow: 1; /* Allows main content to take available space */
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+/* Card grid using Flexbox */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap; /* Allows cards to wrap to the next line */
+    gap: 1.5rem; /* Space between cards */
+    justify-content: center; /* Center cards horizontally */
+}
+
+/* Individual product card styles */
+.product-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden; /* Ensures image corners are rounded */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    flex: 1 1 300px; /* Allows cards to grow, shrink, and have a base width */
+    display: flex;
+    flex-direction: column; /* Content inside card stacks vertically */
+    max-width: 350px; /* Max width for larger screens */
+    transition: transform 0.2s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card__image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Ensures image covers the area without distortion */
+}
+
+.product-card__content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows content to push button to bottom */
+}
+
+.product-card__title {
+    font-size: 1.75rem;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    color: var(--primary-color);
+}
+
+.product-card__description {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    flex-grow: 1; /* Allows description to take space */
+}
+
+.product-card__button {
+    background-color: var(--secondary-color);
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    align-self: flex-start; /* Aligns button to the start within its flex container */
+    transition: background-color 0.2s ease;
+}
+
+.product-card__button:hover {
+    background-color: #27ae60; /* Darker shade of secondary color */
+}
+
+/* Footer styles */
+.page-footer {
+    background-color: var(--text-color);
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: auto; /* Pushes footer to the bottom */
+}
