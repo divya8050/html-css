@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Grid & Subgrid</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Main dashboard wrapper -->
+  <div class="dashboard">
+    
+    <!-- Sidebar navigation -->
+    <aside class="dashboard__sidebar">
+      <h2>Brand</h2>
+      <nav class="nav-list">
+        <a href="#" class="nav-list__link active">Overview</a>
+        <a href="#" class="nav-list__link">Analytics</a>
+        <a href="#" class="nav-list__link">Reports</a>
+        <a href="#" class="nav-list__link">Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Top navigation bar -->
+    <header class="dashboard__header">
+      <input type="search" placeholder="Search reports..." class="search-input">
+      <div class="user-profile">
+        <span>Admin User</span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <!-- Main content area utilizing grid subgrid -->
+    <main class="dashboard__content">
+      <section class="stats-grid">
+        <article class="card">
+          <h3>Total Users</h3>
+          <p class="card__value">24,500</p>
+          <span class="card__trend positive">+12% this month</span>
+        </article>
+        <article class="card">
+          <h3>Active Sessions</h3>
+          <p class="card__value">1,420</p>
+          <span class="card__trend positive">+4% today</span>
+        </article>
+        <article class="card">
+          <h3>Bounce Rate</h3>
+          <p class="card__value">42.3%</p>
+          <span class="card__trend negative">-1.5% this week</span>
+        </article>
+      </section>
+
+      <section class="activity-section">
+        <h3>Recent Activity</h3>
+        <ul class="activity-list">
+          <li><span>Server reboot completed</span> <time>2m ago</time></li>
+          <li><span>New user registration</span> <time>15m ago</time></li>
+          <li><span>Database backup successful</span> <time>1h ago</time></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
