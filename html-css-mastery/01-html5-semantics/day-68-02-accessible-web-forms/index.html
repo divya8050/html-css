@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 2 - Accessible Forms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="form-wrapper">
+    <h2>User Registration</h2>
+    <form action="#" method="POST" class="styled-form">
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" required placeholder="Jane Doe">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+      </div>
+
+      <div class="form-group">
+        <label for="role">Primary Focus</label>
+        <select id="role" name="role">
+          <option value="frontend">Frontend Development</option>
+          <option value="backend">Backend Development</option>
+          <option value="fullstack">Full Stack</option>
+        </select>
+      </div>
+
+      <button type="submit" class="submit-btn">Create Account</button>
+    </form>
+  </div>
+</body>
+</html>
