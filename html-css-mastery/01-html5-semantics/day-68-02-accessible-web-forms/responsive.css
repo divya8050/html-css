@@ -1,0 +1,6 @@
+/* Responsive styles for accessible web forms */
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+}
