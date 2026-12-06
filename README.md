@@ -6,6 +6,7 @@ Personal repository for HTML5 semantics, modern CSS layout techniques, responsiv
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 | [Semantic HTML5 Document Structure (HTML Markup)](html-css-mastery/01-html5-semantics/day-70-01-semantic-document-structure/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/e07a7b48d6c90f8553e1ea52d4b4a36d2994eba4) |
 | 2026-12-05 | [Responsive Flexbox Card Components (HTML Markup)](html-css-mastery/02-flexbox-grid/day-69-03-flexbox-card-grid/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/b5d39f5088c0770181cd3ec904c0036a89c8a6fa) |
 | 2026-12-04 | [Accessible Web Forms and Inputs (HTML Markup)](html-css-mastery/01-html5-semantics/day-68-02-accessible-web-forms/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/d6b27dac4b57fe1d51c1ac4834eb783ee723a299) |
 | 2026-12-03 | [Advanced CSS Grid Layouts and Subgrids](html-css-mastery/02-flexbox-grid/day-67-advanced-css-grid-subgrids/index.html) | `HTML & CSS` | `Beginner` | [Commit](https://github.com/divya8050/html-css/commit/893602675e05c652499a69a870828a69526bd2cc) |
