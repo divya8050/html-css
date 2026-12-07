@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 71 - Advanced CSS Grid</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main dashboard container -->
+    <div class="dashboard">
+        <header class="dashboard__header">
+            <h1>Admin Dashboard</h1>
+            <input type="search" placeholder="Search..." class="dashboard__search">
+        </header>
+        <aside class="dashboard__sidebar">
+            <nav>
+                <a href="#" class="nav-link active">Overview</a>
+                <a href="#" class="nav-link">Analytics</a>
+                <a href="#" class="nav-link">Reports</a>
+                <a href="#" class="nav-link">Settings</a>
+            </nav>
+        </aside>
+        <main class="dashboard__content">
+            <section class="card card--stats">Stats Overview</section>
+            <section class="card card--chart">Main Analytics Chart</section>
+            <section class="card card--recent">Recent Activity Feed</section>
+            <section class="card card--tasks">Pending Tasks</section>
+        </main>
+    </div>
+</body>
+</html>
