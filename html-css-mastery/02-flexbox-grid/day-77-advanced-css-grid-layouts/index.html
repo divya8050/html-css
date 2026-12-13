@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced CSS Grid Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Main dashboard container -->
+  <div class="dashboard">
+    
+    <!-- Sidebar navigation -->
+    <aside class="dashboard__sidebar">
+      <h2 class="dashboard__logo">Acme Corp</h2>
+      <nav class="dashboard__nav">
+        <a href="#" class="dashboard__link is-active">Overview</a>
+        <a href="#" class="dashboard__link">Analytics</a>
+        <a href="#" class="dashboard__link">Reports</a>
+        <a href="#" class="dashboard__link">Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Header bar -->
+    <header class="dashboard__header">
+      <h1 class="dashboard__title">Dashboard Overview</h1>
+      <div class="dashboard__user">Admin User</div>
+    </header>
+
+    <!-- Main content area -->
+    <main class="dashboard__content">
+      
+      <!-- Metric cards -->
+      <section class="card card--metric">
+        <h3>Total Users</h3>
+        <p class="card__value">24,500</p>
+      </section>
+      <section class="card card--metric">
+        <h3>Active Sessions</h3>
+        <p class="card__value">1,240</p>
+      </section>
+      <section class="card card--metric">
+        <h3>Conversion Rate</h3>
+        <p class="card__value">3.2%</p>
+      </section>
+
+      <!-- Main chart panel -->
+      <section class="card card--chart">
+        <h3>Traffic Statistics</h3>
+        <div class="card__placeholder">Chart visualization goes here</div>
+      </section>
+
+      <!-- Recent activity feed -->
+      <section class="card card--activity">
+        <h3>Recent Activity</h3>
+        <ul class="activity-list">
+          <li>New user registered: Jane Doe</li>
+          <li>Server backup completed successfully</li>
+          <li>Settings updated by admin</li>
+        </ul>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
