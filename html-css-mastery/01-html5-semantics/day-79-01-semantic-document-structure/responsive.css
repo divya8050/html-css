@@ -1,0 +1,6 @@
+/* Responsive styles for semantic document structure */
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+}
