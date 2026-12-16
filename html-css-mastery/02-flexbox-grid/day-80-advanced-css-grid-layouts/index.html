@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Grid Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- dashboard wrapper -->
+  <div class="dashboard">
+    <header class="dashboard__header">
+      <h1>Dashboard Overview</h1>
+      <input type="search" placeholder="Search analytics..." class="dashboard__search">
+    </header>
+    <aside class="dashboard__sidebar">
+      <nav class="nav-menu">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#" class="nav-link">Analytics</a>
+        <a href="#" class="nav-link">Reports</a>
+        <a href="#" class="nav-link">Settings</a>
+      </nav>
+    </aside>
+    <main class="dashboard__main">
+      <section class="card card--stats">
+        <h3>Total Users</h3>
+        <p class="stat-value">24,592</p>
+      </section>
+      <section class="card card--stats">
+        <h3>Active Sessions</h3>
+        <p class="stat-value">1,409</p>
+      </section>
+      <section class="card card--chart">
+        <h3>Traffic Performance</h3>
+        <div class="chart-placeholder">Line Chart Container</div>
+      </section>
+      <section class="card card--feed">
+        <h3>Recent Activity</h3>
+        <ul>
+          <li>User John updated profile</li>
+          <li>New report generated</li>
+          <li>Server deployment successful</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
