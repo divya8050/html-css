@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- main dashboard container -->
+  <div class="dashboard">
+    
+    <!-- sidebar navigation -->
+    <aside class="sidebar">
+      <div class="sidebar__logo">
+        <h2>Pulse.</h2>
+      </div>
+      <nav class="sidebar__nav">
+        <a href="#" class="nav-link active">Overview</a>
+        <a href="#" class="nav-link">Analytics</a>
+        <a href="#" class="nav-link">Reports</a>
+        <a href="#" class="nav-link">Settings</a>
+      </nav>
+    </aside>
+
+    <!-- top header bar -->
+    <header class="header">
+      <div class="header__search">
+        <input type="text" placeholder="Search reports...">
+      </div>
+      <div class="header__profile">
+        <span class="profile-name">Alex Developer</span>
+      </div>
+    </header>
+
+    <!-- dashboard core content -->
+    <main class="main-content">
+      <section class="metrics">
+        <div class="card metric-card">
+          <h3>Total Users</h3>
+          <p class="metric-value">24,500</p>
+          <span class="trend positive">+12% this month</span>
+        </div>
+        <div class="card metric-card">
+          <h3>Active Sessions</h3>
+          <p class="metric-value">1,420</p>
+          <span class="trend positive">+4% today</span>
+        </div>
+        <div class="card metric-card">
+          <h3>Bounce Rate</h3>
+          <p class="metric-value">42.3%</p>
+          <span class="trend negative">-1.5% this week</span>
+        </div>
+      </section>
+
+      <section class="charts">
+        <div class="card chart-main">
+          <h3>Revenue Analytics</h3>
+          <div class="chart-placeholder">[Chart Visualizer Area]</div>
+        </div>
+        <div class="card chart-side">
+          <h3>Traffic Sources</h3>
+          <ul class="source-list">
+            <li><span>Organic Search</span> <strong>54%</strong></li>
+            <li><span>Direct</span> <strong>28%</strong></li>
+            <li><span>Referral</span> <strong>18%</strong></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
