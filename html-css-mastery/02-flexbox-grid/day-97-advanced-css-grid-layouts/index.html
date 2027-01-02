@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced CSS Grid Layout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- dashboard container -->
+  <div class="dashboard">
+
+    <!-- site header -->
+    <header class="dashboard__header">
+      <h1>Analytics Dashboard</h1>
+      <div class="user-profile">JD</div>
+    </header>
+
+    <!-- main navigation -->
+    <aside class="dashboard__sidebar">
+      <nav class="nav-menu">
+        <a href="#" class="nav-link active">Overview</a>
+        <a href="#" class="nav-link">Reports</a>
+        <a href="#" class="nav-link">Analytics</a>
+        <a href="#" class="nav-link">Settings</a>
+      </nav>
+    </aside>
+
+    <!-- primary content area -->
+    <main class="dashboard__main">
+      <section class="card card--metric">
+        <h3>Total Revenue</h3>
+        <p class="metric-value">$48,250</p>
+        <span class="trend positive">+12% this month</span>
+      </section>
+
+      <section class="card card--metric">
+        <h3>Active Users</h3>
+        <p class="metric-value">1,429</p>
+        <span class="trend positive">+4% today</span>
+      </section>
+
+      <section class="card card--metric">
+        <h3>Bounce Rate</h3>
+        <p class="metric-value">24.3%</p>
+        <span class="trend negative">-1.5% this week</span>
+      </section>
+
+      <section class="card card--chart">
+        <h3>Performance Overview</h3>
+        <div class="chart-placeholder">Dynamic Grid Visualizer</div>
+      </section>
+
+      <section class="card card--activity">
+        <h3>Recent Activity</h3>
+        <ul class="activity-list">
+          <li>New user registered (Sarah M.)</li>
+          <li>Server backup completed successfully</li>
+          <li>API rate limit threshold updated</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>
